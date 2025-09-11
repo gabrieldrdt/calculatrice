@@ -67,7 +67,7 @@ Lancez l'application :
 
 python calculatrice.py
 
-pour acceder à la calculatrice ""
+pour acceder à la calculatrice "https://calculatrice-l7rf.onrender.com/"
 
 Structure du projet
 
