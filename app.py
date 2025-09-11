@@ -1,9 +1,8 @@
-from app import app as application
 from cmath import isfinite
 from flask import Flask, request, jsonify, render_template
 import re
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder='static', template_folder='templates')
 
 @app.route('/')
 def index():
@@ -32,4 +31,4 @@ def calculate():
         return jsonify({'result': '0', 'error': str(e)})
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(host='0.0.0.0', debug=True)  # Pour le développement local uniquement
