@@ -1,0 +1,117 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.calculator {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    max-width: 90%;
+    transition: transform 0.3s ease;
+}
+
+.calculator:hover {
+    transform: scale(1.02);
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    font-size: 28px;
+    text-align: right;
+    padding: 15px;
+    background: #f5f7fa;
+    color: #333;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-family: 'Courier New', monospace;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* Ajusté à 5 colonnes pour le numpad */
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #e0e0e0;
+    color: #333;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+button:hover {
+    background: #d0d0d0;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button.operator {
+    background: #4a90e2;
+    color: white;
+}
+
+button.operator:hover {
+    background: #357abd;
+}
+
+button.equals {
+    background: #f39c12;
+    color: white;
+    grid-column: span 2; /* = s'étend sur deux colonnes */
+}
+
+button.equals:hover {
+    background: #d88c0f;
+}
+
+button.clear {
+    background: #e74c3c;
+    color: white;
+}
+
+button.clear:hover {
+    background: #c0392b;
+}
+
+button:empty {
+    background: transparent;
+    border: none;
+    cursor: default;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        width: 280px;
+    }
+
+    #display {
+        font-size: 24px;
+        height: 60px;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 12px;
+    }
+}
